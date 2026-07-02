@@ -49,9 +49,9 @@ end, { desc = '[T]oggle [L]ine Numbers' })
 vim.keymap.set('n', '<leader>d', vim.diagnostic.open_float, { desc = 'Show [D]iagnostic message' })
 
 -- Telescope extra keymaps
-vim.keymap.set('n', '<leader>gs', '<cmd>Telescope git_status<cr>', { desc = '[G]it [S]tatus' })
-vim.keymap.set('n', '<leader>gc', '<cmd>Telescope git_commits<cr>', { desc = '[G]it [C]ommits' })
-vim.keymap.set('n', '<leader>gb', '<cmd>Telescope git_bcommits<cr>', { desc = '[G]it [B]uffer commits' })
+-- vim.keymap.set('n', '<leader>gs', '<cmd>Telescope git_status<cr>', { desc = '[G]it [S]tatus' })
+-- vim.keymap.set('n', '<leader>gc', '<cmd>Telescope git_commits<cr>', { desc = '[G]it [C]ommits' })
+-- vim.keymap.set('n', '<leader>gb', '<cmd>Telescope git_bcommits<cr>', { desc = '[G]it [B]uffer commits' })
 vim.keymap.set(
   'n',
   '<leader>o',
