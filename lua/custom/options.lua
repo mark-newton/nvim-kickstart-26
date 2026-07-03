@@ -69,6 +69,24 @@ vim.api.nvim_create_autocmd('FileType', {
 vim.cmd [[let &t_Cs = "\e[4:3m"]]
 vim.cmd [[let &t_Ce = "\e[4:0m"]]
 
+-- Auto commands for vim.plug
+vim.api.nvim_create_user_command("PackAdd", function(opts)
+    vim.pack.add(opts.fargs)
+end, { nargs = "+", desc = "Add plugins (:PackAdd user/repo1 user/repo2)" })
+
+vim.api.nvim_create_user_command("PackDel", function(opts)
+    vim.pack.del(opts.fargs)
+end, { nargs = "+", desc = "Delete plugins (:PackDel plugin1 plugin2)" })
+
+vim.api.nvim_create_user_command("PackUpdate", function(opts)
+    if opts.args:match("%S") then
+        local plugins = vim.split(opts.args, "%s+", { trimempty = true })
+        vim.pack.update(plugins)
+    else
+        vim.pack.update()
+    end
+end, { nargs = "*", desc = "Update all plugins or specific ones" })
+
 -- Auto commands by filetype
 vim.api.nvim_create_autocmd('FileType', {
   pattern = { 'lua', 'vim', 'sh' },
