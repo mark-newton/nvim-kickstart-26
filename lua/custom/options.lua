@@ -1,12 +1,13 @@
 -- vim ui2
+vim.opt.messagesopt:append('timeout:4500')
+vim.opt.messagesopt:append('maxheight:50')
 require('vim._core.ui2').enable({
     enable = true,
     msg = {
         target = "cmd", -- options: cmd(classic), msg(similar to noice)
         pager = { height = 1 },
-        msg   = { height = 0.5, timeout = 4500 },
+        msg   = { height = 0.5 },
         dialog = { height = 0.5 },
-        cmd    = { height = 0.5 },
     },
 })
 
@@ -81,9 +82,9 @@ end, { nargs = "+", desc = "Delete plugins (:PackDel plugin1 plugin2)" })
 vim.api.nvim_create_user_command("PackUpdate", function(opts)
     if opts.args:match("%S") then
         local plugins = vim.split(opts.args, "%s+", { trimempty = true })
-        vim.pack.update(plugins)
+        vim.pack.update(plugins, { force = true })
     else
-        vim.pack.update()
+        vim.pack.update(nil, { force = true })
     end
 end, { nargs = "*", desc = "Update all plugins or specific ones" })
 

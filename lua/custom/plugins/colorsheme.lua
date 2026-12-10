@@ -23,6 +23,7 @@ local override_set = {
   -- kanagawa/kanso: zenblue2 = #2D4F67, oldWhite = #C8C093, inkYellow = #c4b28a
   CurSearch = { guibg = '#DCA561', guifg = '#15171c' },
   CursorLine = { guibg = '#1c1e22' },
+  Comment = { guifg = '#5C6974' },  -- originally #46474f
   DiagnosticSignError = { guifg = '#db4b4b' },
   DiagnosticSignHint = { guifg = '#1abc9c' },
   DiagnosticSignInfo = { guifg = '#0db9d7' },

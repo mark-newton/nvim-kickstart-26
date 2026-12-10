@@ -18,7 +18,8 @@ vim.keymap.set('n', '<tab>', 'za')
 
 -- splits
 vim.keymap.set('n', '<leader>v', '<C-w>v') -- split window vertically
-vim.keymap.set('n', '<leader>b', '<C-w>s') -- split window horizontally (h used by gitsigns)
+vim.keymap.set('n', '<leader>h', '<C-w>s') -- split window horizontally
+vim.keymap.set('n', '<leader>-', '<C-w>s') -- split window horizontally
 vim.keymap.set('n', '<leader>w', '<C-w>w') -- swap to next window
 vim.keymap.set('n', '<leader>x', ':close<CR>') -- close current split window
 vim.keymap.set('n', '<leader><left>', ':vertical resize +20<cr>')
